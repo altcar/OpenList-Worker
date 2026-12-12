@@ -124,7 +124,7 @@
     "artplayer": "^5.4.0",
     "artplayer-plugin-danmuku": "^5.3.0",
     "asciinema-player": "^3.15.1",
-    "axios": "^1.18.1",
+    "axios": "^1.20.0",
     "bcryptjs": "^2.4.3",
     "bencode": "^4.0.0",
     "chardet": "^2.2.0",
@@ -132,7 +132,7 @@
     "copy-to-clipboard": "^3.3.3",
     "crypto-js": "^4.2.0",
     "docx-preview": "^0.3.7",
-    "handlebars": "^4.7.9",
+    "handlebars": "^4.7.10",
     "hash-wasm": "^4.12.0",
     "highlight.js": "^11.11.1",
     "hls.js": "^1.6.16",
@@ -167,6 +167,13 @@
     "typescript-natural-sort": "^0.7.2",
     "xpath": "^0.0.34",
     "zod": "^3.23.8"
+  },
+  "pnpm": {
+    "overrides": {
+      "cross-spawn": "7.1.1",
+      "seroval": "1.6.11",
+      "shell-quote": "1.11.0"
+    }
   },
   "lint-staged": {
     "**/*.{js,ts,css,tsx,jsx,md,html,yml,yaml}": "prettier --write"
